@@ -1,0 +1,54 @@
+*{
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+span{
+    display: block;
+}
+
+.btn-login{
+    padding: 8px 15px;
+    border-radius: 12px;
+    background-color: #ffff;
+    border: 2px solid;
+    box-shadow: 2px 2px 1px black;
+}
+
+.btn-crt{
+    padding: 8px 15px; 
+    border-radius: 12px;
+    background-color: rgb(255, 109, 44);
+    color: #ffff;
+    border: 2px solid black;
+    box-shadow: 2px 2px 1px black;
+    height: fit-content;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.highlight {
+  font-family: 'Covered By Your Grace', cursive;
+  color: #0f766e;
+  font-size: 56px;
+}
+
+.hero-img{
+    height: 500px;
+    width: 400px;
+}
